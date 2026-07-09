@@ -1,0 +1,24 @@
+{
+  "device_id": "A92X-77Q",
+  "status": "active",
+  "last_check_in": "2026-01-07T22:41:00Z",
+  "battery_level": 87,
+  "location": {
+    "latitude": 40.7440,
+    "longitude": -74.0257
+  },
+  "sensors": [
+    {
+      "type": "temperature",
+      "value": 21.6,
+      "unit": "C"
+    },
+    {
+      "type": "pressure",
+      "value": 101.3,
+      "unit": "kPa"
+    }
+  ],
+  "alerts": [],
+  "firmware_version": "v3.2.1"
+}
