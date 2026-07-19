@@ -14,7 +14,7 @@ class HashMap:
             if(key == record_key):
                 bucket[index] = (key,value)
                 return
-            bucket.append((key,value))
+        bucket.append((key,value))
     
     # delete method
     def delete(self, key):
@@ -25,7 +25,7 @@ class HashMap:
             if key == record_key:
                 bucket.pop(index)
                 return
-        print('Value not found.')
+        return("Value not found.")
     
     # retrieve method 
     def retrieve(self, key):
@@ -35,4 +35,4 @@ class HashMap:
         for index, (record_key, record_value) in enumerate(bucket): #nested tuple unpacking
             if key == record_key:
                 return record_value
-        return print("Key not found.")
+        return "Key not found."
