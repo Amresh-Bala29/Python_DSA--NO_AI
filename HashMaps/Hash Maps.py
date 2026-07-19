@@ -36,3 +36,15 @@ class HashMap:
             if key == record_key:
                 return record_value
         return "Key not found."
+
+    def __str__(self):
+        return str((self.hash_map))
+    
+
+#Tests
+
+yc = HashMap(4)
+yc.insert('Jared', 'Partner')
+yc.insert('Ryan', 'Director')
+yc.insert('Gary', "President")
+print(yc)
