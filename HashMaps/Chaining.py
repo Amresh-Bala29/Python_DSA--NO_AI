@@ -1,4 +1,4 @@
-# Hash maps
+# Hash maps w/ separate chaining collision handling
 
 class HashMap:
     def __init__(self,size):
@@ -45,6 +45,6 @@ class HashMap:
 
 yc = HashMap(4)
 yc.insert('Jared', 'Partner')
-yc.insert('Ryan', 'Director')
+yc.insert('Ryan', 'Operations')
 yc.insert('Gary', "President")
 print(yc)
