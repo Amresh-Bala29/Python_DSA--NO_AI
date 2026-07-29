@@ -1,4 +1,4 @@
-# implementing an n-ary tree
+# implenting n-ary tree
 
 # Node class
 class Node:
