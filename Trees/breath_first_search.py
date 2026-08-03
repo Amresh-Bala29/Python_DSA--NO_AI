@@ -1,4 +1,4 @@
-# Breath first searching algorithm for searching tree nodes
+# Breath first searching algorithm for tree data structures (Level Order Traversal)
 
 from n_ary_tree import Node,ntree  #import tree class 
 
@@ -35,12 +35,13 @@ def bfs_2(root: Node, target):
         #frontier = frontier[1:] #manually removing first element
         current_path = frontier.pop(0)
         if current_path[-1].value == target:
-            return f"Value found at this path: {current_path}"
+            current_path_values = [nodes.value for nodes in current_path]
+            return f"Value found at this path: {current_path_values}"
         else:
             for child in current_path[-1].children:
                 new_path = current_path.copy() + [child]
                 frontier.append(new_path)
-        return "Value not found"
+    return "Value not found"
     
 #test
 tree_1 = ntree(1)
@@ -53,3 +54,4 @@ node_7 = node_3.add_child(7)
 
 print(tree_1)
 print(bfs(tree_1.root, 6))
+print(bfs_2(tree_1.root, 5))
