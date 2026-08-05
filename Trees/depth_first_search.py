@@ -35,6 +35,17 @@ def dfs_2(root: Node, target):
                 new_path = current_path + [child_node]
                 frontier.append(new_path)
     return 'Value not found'
+
+# recursive dfs implementation
+def dfs_recursion(root:Node, target):
+    if root.value == target:
+        path = path_reconstruction(root)
+        return f"Value found at this path: {path}"
+    for child in root.children:
+        result = dfs_recursion(child, target)
+        if result is not None:
+            return result
+    return None
         
 # test cases --> stole from breath_first_search.py
 tree_1 = ntree(1)
@@ -49,3 +60,4 @@ print(tree_1)
 print(dfs(tree_1.root, 6))
 print(dfs_2(tree_1.root, 6))
 print(dfs_2(tree_1.root, 5))
+print(dfs_recursion(tree_1.root, 5))
