@@ -1,6 +1,5 @@
 # Open Addressing w/ Linear probing Collision handling
 
-
 # IMPLEMENT MY OWN SOLUTION HERE LATER --> THIS ONE SUCKS FROM CODEACADEMY
 class HashMap:
   def __init__(self, array_size):
