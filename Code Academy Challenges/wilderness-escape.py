@@ -1,1 +1,0 @@
-# Wilderness escape tree project
