@@ -57,8 +57,15 @@ class maxheap:
                  index = largest
             else:
                 break
-
-
+    #pop max value
+    def pop_max(self):
+         if not self.heap:
+              return
+         self.heap[0], self.heap[-1] = self.heap[-1], self.heap[0]
+         max_value = self.heap.pop()
+         if self.heap:
+            self.heapifyDown(0)
+         return max_value
 
 
 #test cases
